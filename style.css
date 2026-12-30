@@ -260,7 +260,7 @@ h1 span {
   position: absolute;
   width: 90%;
   height: 70%;
-  background: linear-gradient(120deg, #f58220 0 38%, transparent 38%), linear-gradient(300deg, #16854a 0 35%, transparent 35%);
+  
   opacity: .18;
   transform: skewX(-10deg)
 }
